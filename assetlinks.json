@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.magizh181125.twa",
+        "sha256_cert_fingerprints": ["E9:F5:6E:3A:81:55:48:96:57:42:76:B2:F0:49:A3:EF:EB:0F:B1:28:5C:64:2F:59:AF:78:AD:62:4F:AB:6C:FF"]
+      }
+    }]
